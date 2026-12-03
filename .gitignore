@@ -1,0 +1,8 @@
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Office temporary lock files
+~$*
