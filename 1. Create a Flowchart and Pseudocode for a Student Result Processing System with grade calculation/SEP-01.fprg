@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="SEP-01"/>
+        <attribute name="authors" value="chait"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-03 05:36:09 PM"/>
+        <attribute name="created" value="Y2hhaXQ7Q0hBSVRBTllBOzIwMjYtMTItMDM7MDQ6Mzg6MDggUE07MjQ2Mg=="/>
+        <attribute name="edited" value="Y2hhaXQ7Q0hBSVRBTllBOzIwMjYtMTItMDM7MDQ6NDE6NDQgUE07MTtjaGFpdDtDSEFJVEFOWUE7MjAyNi0xMi0wMzswMToyMTowOSBQTTs1MDc1"/>
+        <attribute name="edited" value="Y2hhaXQ7Q0hBSVRBTllBOzIwMjYtMTItMDM7MDU6MzY6MDkgUE07MTsyNTcw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="M1" type="Integer" array="False" size=""/>
+            <input variable="M1"/>
+            <declare name="M2" type="Integer" array="False" size=""/>
+            <input variable="M2"/>
+            <declare name="M3" type="Integer" array="False" size=""/>
+            <input variable="M3"/>
+            <declare name="M4" type="Integer" array="False" size=""/>
+            <input variable="M4"/>
+            <declare name="M5" type="Integer" array="False" size=""/>
+            <input variable="M5"/>
+            <declare name="TOTAL" type="Integer" array="False" size=""/>
+            <declare name="PERCENTAGE" type="Real" array="False" size=""/>
+            <declare name="GRADE" type="String" array="False" size=""/>
+            <assign variable="TOTAL" expression="M1 + M2 + M3 + M4 + M5"/>
+            <assign variable="PERCENTAGE" expression="TOTAL / 5.0"/>
+            <if expression="PERCENTAGE &gt;= 90">
+                <then>
+                    <assign variable="GRADE" expression="&quot;A+&quot;"/>
+                </then>
+                <else>
+                    <if expression="PERCENTAGE &gt;= 80">
+                        <then>
+                            <assign variable="GRADE" expression="&quot;A&quot;"/>
+                        </then>
+                        <else>
+                            <if expression="PERCENTAGE&gt;=70">
+                                <then>
+                                    <assign variable="GRADE" expression="&quot;B&quot;"/>
+                                </then>
+                                <else>
+                                    <if expression="PERCENTAGE&gt;=60">
+                                        <then>
+                                            <assign variable="GRADE" expression="&quot;C&quot;"/>
+                                        </then>
+                                        <else>
+                                            <if expression="PERCENTAGE&gt;=40">
+                                                <then>
+                                                    <assign variable="GRADE" expression="&quot;D&quot;"/>
+                                                </then>
+                                                <else>
+                                                    <assign variable="GRADE" expression="&quot;FAIL&quot;"/>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="TOTAL" newline="True"/>
+            <output expression="PERCENTAGE" newline="True"/>
+            <output expression="GRADE" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
