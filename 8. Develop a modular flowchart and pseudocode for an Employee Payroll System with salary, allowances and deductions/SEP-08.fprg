@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="SEP-08"/>
+        <attribute name="authors" value="chait"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-03 09:07:36 PM"/>
+        <attribute name="created" value="Y2hhaXQ7Q0hBSVRBTllBOzIwMjYtMTItMDM7MDg6NTI6MjAgUE07MjQ1Ng=="/>
+        <attribute name="edited" value="Y2hhaXQ7Q0hBSVRBTllBOzIwMjYtMTItMDM7MDk6MDc6MzYgUE07MTsyNTcy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="EmployeeName" type="String" array="False" size=""/>
+            <declare name="BasicSalary" type="Real" array="False" size=""/>
+            <declare name="HRA" type="Real" array="False" size=""/>
+            <declare name="DA" type="Real" array="False" size=""/>
+            <declare name="PF" type="Real" array="False" size=""/>
+            <declare name="GROSSSALARY" type="Real" array="False" size=""/>
+            <declare name="TAX" type="Real" array="False" size=""/>
+            <declare name="TOTALDEDUCTION" type="Real" array="False" size=""/>
+            <declare name="NETSALARY" type="Real" array="False" size=""/>
+            <input variable="EmployeeName"/>
+            <input variable="BasicSalary"/>
+            <assign variable="HRA" expression="BasicSalary * 20 / 100"/>
+            <assign variable="DA" expression="BasicSalary * 10 / 100"/>
+            <assign variable="PF" expression="BasicSalary * 12 / 100"/>
+            <assign variable="GROSSSALARY" expression="BasicSalary + HRA + DA"/>
+            <assign variable="TAX" expression="GROSSSALARY * 5 / 100"/>
+            <assign variable="TOTALDEDUCTION" expression="PF + TAX"/>
+            <assign variable="NETSALARY" expression="GROSSSALARY - TOTALDEDUCTION"/>
+            <output expression="&quot;Employee Name: &quot; &amp; EmployeeName" newline="True"/>
+            <output expression="&quot;Basic Salary: &quot; &amp; BasicSalary" newline="True"/>
+            <output expression="&quot;Gross Salary: &quot; &amp; GROSSSALARY" newline="True"/>
+            <output expression="&quot;Total Deductions: &quot; &amp; TOTALDEDUCTION" newline="True"/>
+            <output expression="&quot;Net Salary: &quot; &amp; NETSALARY" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
