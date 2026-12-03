@@ -1,0 +1,56 @@
+<mxfile host="app.diagrams.net" modified="2026-12-04T00:57:00.000Z" agent="Draw.io Desktop" version="24.7.17">
+  <diagram id="exp07-pert-network" name="HMS PERT Network Diagram">
+    <mxGraphModel dx="1200" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="PERT Network Diagram — Hospital Management System (Critical Path: A → B → D → G → I = 19 Days)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1;fontColor=#0F294A;" vertex="1" parent="1">
+          <mxGeometry x="140" y="15" width="880" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="START&#xa;(Day 0)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0F294A;strokeColor=#0F294A;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="250" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="nA" value="Activity A (CRITICAL)&#xa;Requirements &amp; Workflow&#xa;te = 3.0d | ES:0 EF:3 | Slack:0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="240" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="nB" value="Activity B (CRITICAL)&#xa;DB Schema &amp; EHR Arch&#xa;te = 4.0d | ES:3 EF:7 | Slack:0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="110" width="175" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="nC" value="Activity C&#xa;UI/UX Portals&#xa;te = 2.0d | ES:3 EF:5 | Slack:3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="370" y="370" width="175" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="nD" value="Activity D (CRITICAL)&#xa;Patient OPD &amp; Billing&#xa;te = 6.0d | ES:7 EF:13 | Slack:0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="70" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="nE" value="Activity E&#xa;Pharmacy &amp; Lab Mgmt&#xa;te = 5.0d | ES:7 EF:12 | Slack:1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="600" y="240" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="nF" value="Activity F&#xa;Doctor Scheduling&#xa;te = 3.0d | ES:5 EF:8 | Slack:6" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="600" y="410" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="nG" value="Activity G (CRITICAL)&#xa;Integration &amp; HL7 Test&#xa;te = 4.0d | ES:13 EF:17 | Slack:0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="835" y="130" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="nH" value="Activity H&#xa;Staff Training &amp; Migration&#xa;te = 3.0d | ES:12 EF:15 | Slack:2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="835" y="340" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="nI" value="Activity I (CRITICAL)&#xa;UAT &amp; Go-Live&#xa;te = 2.0d | ES:17 EF:19 | Slack:0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="240" width="175" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" style="strokeColor=#DC2626;strokeWidth=2.5;" edge="1" parent="1" source="start" target="nA"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e1" style="strokeColor=#DC2626;strokeWidth=2.5;" edge="1" parent="1" source="nA" target="nB"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="strokeColor=#2563EB;strokeWidth=1.5;" edge="1" parent="1" source="nA" target="nC"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="strokeColor=#DC2626;strokeWidth=2.5;" edge="1" parent="1" source="nB" target="nD"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" style="strokeColor=#2563EB;strokeWidth=1.5;" edge="1" parent="1" source="nB" target="nE"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" style="strokeColor=#2563EB;strokeWidth=1.5;" edge="1" parent="1" source="nC" target="nE"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" style="strokeColor=#2563EB;strokeWidth=1.5;" edge="1" parent="1" source="nC" target="nF"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" style="strokeColor=#DC2626;strokeWidth=2.5;" edge="1" parent="1" source="nD" target="nG"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" style="strokeColor=#2563EB;strokeWidth=1.5;" edge="1" parent="1" source="nE" target="nG"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" style="strokeColor=#2563EB;strokeWidth=1.5;" edge="1" parent="1" source="nE" target="nH"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" style="strokeColor=#2563EB;strokeWidth=1.5;" edge="1" parent="1" source="nF" target="nH"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" style="strokeColor=#DC2626;strokeWidth=2.5;" edge="1" parent="1" source="nG" target="nI"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e12" style="strokeColor=#2563EB;strokeWidth=1.5;" edge="1" parent="1" source="nH" target="nI"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
